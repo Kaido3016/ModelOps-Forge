@@ -1,4 +1,4 @@
-# mlpipe — an end-to-end MLOps pipeline
+# MLOps Forge
 
 A compact but **production-grade** reference implementation of the full model
 lifecycle — **data → features → train → track → register → serve → monitor** —
