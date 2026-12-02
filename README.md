@@ -9,7 +9,7 @@ It runs **entirely offline** (no network, no GPU), trains in seconds on a
 reproducible synthetic dataset, and every number in this README was produced by
 actually running the code (see [Results](#results-real-run)).
 
-- Author: **Nizar Assad**
+- Author: **Ali El-Sayed Ali**
 - License: MIT
 - Stack: scikit-learn · XGBoost (optional) · pydantic · FastAPI · MLflow (optional) · pytest · Docker · GitHub Actions
 
